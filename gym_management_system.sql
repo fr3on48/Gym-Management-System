@@ -1,4 +1,3 @@
-CREATE DATABASE IF NOT EXISTS gym_mangement;
 USE gym_mangement;
 
 -- Members table
