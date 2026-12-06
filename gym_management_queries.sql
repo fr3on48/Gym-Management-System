@@ -1,9 +1,5 @@
--- Gym Management System - SQL Queries
--- Database: gym_mangement (MariaDB)
 -- These queries demonstrate retrieval, filtering, sorting, aggregation,
 -- joins, subqueries, functions, and transaction handling.
--- Run after gym_management_system.sql.
-
 USE gym_mangement;
 
 -- 1. DISPLAY ALL TABLE DATA
