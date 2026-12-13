@@ -312,7 +312,24 @@ ROLLBACK;
 
 SELECT * FROM payments WHERE payment_id = 1;
 
--- 19. FINAL DATABASE CHECKS
+--19. delete example
+--this example deletes a training session temporarily
+-- ROLLBACK restores the deleted record.
+
+SELETE FROM training_sessions
+WHERE session_id = 5;
+
+SELECT *
+FROM training_sessions
+    WHERE session_id = 5;
+
+ROLLBACK;
+
+SELECT *
+FROM training_sessions
+WHERE session_id = 5;    
+
+-- 20. FINAL DATABASE CHECKS
 SHOW TABLES;
 
 SELECT 'members' AS table_name, COUNT(*) AS total FROM members
