@@ -316,12 +316,14 @@ SELECT * FROM payments WHERE payment_id = 1;
 --this example deletes a training session temporarily
 -- ROLLBACK restores the deleted record.
 
-SELETE FROM training_sessions
+START TRANSACTION;
+
+DELETE FROM training_sessions
 WHERE session_id = 5;
 
 SELECT *
 FROM training_sessions
-    WHERE session_id = 5;
+WHERE session_id = 5;
 
 ROLLBACK;
 
