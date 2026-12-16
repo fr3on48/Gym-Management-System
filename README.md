@@ -1,94 +1,53 @@
-Gym Management System
+# Gym Management System
 
-B103 – Databases & Big Data
+## B103 - Databases & Big Data
 
-1. Project Overview
+### Project Overview
 
-The Gym Management System is a relational database project developed to demonstrate how database technology can support the daily operations of a gym.
+The Gym Management System is a relationa database project developed project to demonstrate how database technology can support the daily operations of a gym.
 
-The system stores and manages information about members, membership plans, memberships, trainers, training sessions, and payments.
+The system manages information about members, membership plans, memberships, trainers, training sessions, and payments.
 
-The database was implemented using MariaDB and managed through DBeaver.
+The database was implement using MariaDB and managed through DBeaver.
 
-2. Database Structure
+### Database Structure
 
 The database contains six tables:
 
-members: Stores member information and contact details.
+1. **members** - Stores member information and contact details
+2. **membership_plans** - Stores membership packages, duraions, durations, and prices
+3. **memberships** - connects members with their membership plans
+4. **trainers** - Stores trainer information and specializations
+5. **training_sessions** - Stores scheduled training sessions.
+6. **payments** - Stores payment amounts, dates, and payment method.
 
-membership_plans: Stores membership packages, durations, and prices.
+### SQL Features
 
-memberships: Connects members with the plans they purchase.
+- Database and table creation
+- primary keys and foreign keys
+- insert, seect, update, and selete operations
+- WHERE conditions and filtering
+- ORDER BY and DISTINCT
+- Aggregate functions (COUNT, SUM, AVG, MIN, MAX)
+- GROUP BY and HAVING
+- INNER JOIN, LEFT JOIN , and RIGHT JOIN
+- UNION and UNION ALL
+- Subquires
+- String, date, and numerical functions
+- IF and CASE statements
+- Transactions and ROLLBACK
 
-trainers: Stores trainer information and specializations.
+### Project Files
 
-training_sessions: Stores scheduled training sessions and their related members and trainers.
+- `gym_management_system.sql` - Creates the, tables , relationships, and sample records.
+- `gym_management_queries.sql` - Contains SQL quieries for testing demonstrating database functionality.
+- `gym_management_erd.pdf` - shows the database entities, attributes and relationships.
 
-payments: Stores payment amounts, dates, and payment methods.
+### how to run 
 
-Primary keys and foreign keys establish relationships between the tables and help maintain data integrity.
+1. Open Dbeaver and connect to MariaDB.
+2. Open `gym_management_system.sql`.
+3. excute the script on a fresh database to create the tables and insert sample data.
+4. Execute individual quiers to explore the database.
 
-3. SQL Features
-
-The project demonstrates:
-
-Database and table creation.
-
-Primary keys and foreign keys.
-
-Inserting and retrieving records.
-
-Filtering and sorting data.
-
-Updating records.
-
-Aggregate functions such as COUNT, SUM, AVG, MIN, and MAX.
-
-GROUP BY and HAVING.
-
-INNER JOIN, LEFT JOIN, and RIGHT JOIN.
-
-UNION and UNION ALL.
-
-Subqueries.
-
-String, date, and numerical functions.
-
-Transactions and ROLLBACK.
-
-4. Project Files
-
-gym_management_system.sql – Creates the database, tables, relationships, and sample records.
-
-gym_management_queries.sql – Contains SQL queries used to test and demonstrate database functionality.
-
-gym_management_erd.pdf – Entity Relationship Diagram showing the database structure and relationships.
-
-5. Requirements
-
-MariaDB
-
-DBeaver
-
-A computer capable of running MariaDB
-
-6. How to Run
-
-Open DBeaver and connect to MariaDB.
-
-Open gym_management_system.sql.
-
-Execute the script to create the database and insert sample data (only on a fresh database).
-
-Open gym_management_queries.sql.
-
-Execute individual queries to explore and test the database.
-
-Database name: gym_mangement
-
-7. Author
-
-Ahmed Yasser Helmy Abdelaziz Soliman
-
-BSc Computer Science
-GISMA University of Applied Sciences
+**Database name:** `gym_mangement`
